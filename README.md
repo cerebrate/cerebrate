@@ -33,11 +33,11 @@ I hope you enjoy whichever you came here for! Incidentally, I also do freelance 
 
 ### Recent fiction
 <!-- fiction starts -->
+* [A Timely Gift](https://eldraeverse.com/2026/12/22/a-timely-gift/) - 
 * [Squishy Language](https://eldraeverse.com/2026/12/19/squishy-language/) - Sat, 19 Dec 2026 19:35:21 GM
 * [(3/15) Ministries of the Imperial Service: The Admiralty](https://eldraeverse.com/2026/11/30/3-15-ministries-of-the-imperial-service-the-admiralty/) - Mon, 30 Nov 2026 21:05:31 GM
 * [(2/15) Ministries of the Empire: Intro, and the Exchequer](https://eldraeverse.com/2026/11/21/2-15-ministries-of-the-empire-intro-and-the-exchequer/) - Sat, 21 Nov 2026 05:05:34 GM
 * [(1/15) The Imperial Household](https://eldraeverse.com/2026/11/01/1-15-the-imperial-household/) - Sun, 01 Nov 2026 04:29:33 GM
-* [Black Mountain](https://eldraeverse.com/2026/10/31/black-mountain/) - Sat, 31 Oct 2026 03:50:05 GM
 <!-- fiction ends -->
 
 More fiction at [eldraeverse.com](https://eldraeverse.com/)
